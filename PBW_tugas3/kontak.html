@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg-gray-50 text-gray-800">
+    <nav class="bg-gray-800 text-white p-4">
+      <div class="flex justify-center gap-10">
+        <a href="home.html" class="hover:text-yellow-400 font-bold">HOME</a>
+        <a href="galery.html" class="hover:text-yellow-400 font-bold">GALERY</a>
+        <a href="kontak.html" class="text-yellow-400 font-bold">KONTAK</a>
+        <a href="aboutme.html" class="hover:text-yellow-400 font-bold"
+          >ABOUT ME</a
+        >
+      </div>
+    </nav>
+
+    <section class="max-w-xl mx-auto mt-10 p-6 bg-white shadow-md rounded-lg">
+      <h2 class="text-2xl font-bold mb-6 text-purple-700 text-center">
+        Form Saran & Masukan
+      </h2>
+
+      <p class="text-gray-600 text-center mb-6">
+        Punya ide, kritik, atau saran untuk pengembangan website ini? Silakan
+        tulis pendapatmu di bawah aku sangat menghargainya
+      </p>
+
+      <form class="space-y-4">
+        <div>
+          <label class="block mb-1 font-medium">Nama Lengkap:</label>
+          <input
+            type="text"
+            placeholder="Tulis nama kamu..."
+            class="w-full border border-gray-400 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400"
+            required
+          />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Email (opsional):</label>
+          <input
+            type="email"
+            placeholder="contoh: @gmail.com"
+            class="w-full border border-gray-400 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400"
+          />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Subjek:</label>
+          <input
+            type="text"
+            placeholder="Misalnya: Tampilan Website, Konten, dll."
+            class="w-full border border-gray-400 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400"
+            required
+          />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Saran atau Masukan:</label>
+          <textarea
+            rows="5"
+            placeholder="Tuliskan saran, ide, atau kritikmu di sini..."
+            class="w-full border border-gray-400 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400"
+            required
+          ></textarea>
+        </div>
+
+        <div class="text-center">
+          <button
+            type="submit"
+            class="bg-purple-600 text-white px-8 py-2 rounded-lg hover:bg-purple-700 transition"
+          >
+            Kirim Saran
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="max-w-3xl mx-auto mt-12 bg-white p-6 rounded-lg shadow-md">
+      <h2 class="text-2xl font-bold text-purple-700 text-center mb-6">
+        Informasi Kontak Langsung
+      </h2>
+      <div class="text-center space-y-2 text-gray-700">
+        <p>
+          Email:
+          <a
+            href="mailto:1112415802@dinus.ac.id"
+            class="text-purple-600 hover:underline"
+            >1112415802@dinus.ac.id</a
+          >
+        </p>
+        <p>
+          WhatsApp:
+          <a
+            href="https://wa.me/625762135080"
+            class="text-purple-600 hover:underline"
+            target="_blank"
+            >+62 857-6213-5080</a
+          >
+        </p>
+        <p>Alamat: Universitas Dian Nuswantoro, Semarang, Jawa Tengah</p>
+      </div>
+    </section>
+
+    <!-- Media Sosial -->
+    <section
+      class="max-w-3xl mx-auto mt-8 bg-white p-6 rounded-lg shadow-md text-center"
+    >
+      <h2 class="text-2xl font-bold text-purple-700 mb-6">Temukan Saya di</h2>
+      <div class="flex justify-center gap-6 text-lg">
+        <a
+          href="https://www.instagram.com/zarifahdara"
+          target="_blank"
+          class="hover:text-purple-600 transition"
+        >
+          Instagram
+        </a>
+        <a
+          href="https://github.com/zarifahdara"
+          target="_blank"
+          class="hover:text-purple-600 transition"
+        >
+          GitHub
+        </a>
+        <a
+          href="mailto:1112415802@dinus.ac.id"
+          class="hover:text-purple-600 transition"
+        >
+          Email
+        </a>
+      </div>
+    </section>
+
+    <!-- Peta Lokasi -->
+    <section
+      class="max-w-3xl mx-auto mt-10 mb-12 bg-white p-6 rounded-lg shadow-md"
+    >
+      <h2 class="text-2xl font-bold text-purple-700 text-center mb-4">
+        Lokasi Kampus Saya
+      </h2>
+      <div class="flex justify-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.840765214989!2d110.4090606!3d-6.9826794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708b4ec52229d7%3A0xc791d6abc9236c7!2sUniversitas%20Dian%20Nuswantoro!5e0!3m2!1sid!2sid!4v1708765432109"
+          width="100%"
+          height="300"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+      <p>
+        © 2025 <strong>Zarifah Dara Ningtias</strong> | Mahasiswa Teknik
+        Informatika
+      </p>
+    </footer>
+
+    <script>
+      const form = document.querySelector("form");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Terima kasih! Pesan dan sarannya sudah terkirim ");
+        form.reset();
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

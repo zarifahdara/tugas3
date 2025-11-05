@@ -1,0 +1,137 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  color: #000000;
+}
+
+.left-side {
+  flex: 1;
+  min-width: 250px;
+}
+
+.box {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #6b46c1;
+}
+
+.box h2,
+.box h3 {
+  color: #6b46c1;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.box ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.box li {
+  margin-bottom: 5px;
+}
+.right-side {
+  flex: 2;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.main-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 30px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.right-side h2 {
+  color: #6b46c1;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 1px dashed #cbd5e0;
+  border-radius: 6px;
+}
+
+.profile-section .info {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.profile-section p {
+  margin: 0;
+  font-size: 0.95em;
+}
+
+.profile-section strong {
+  color: #4a5568;
+  display: block;
+  margin-bottom: 3px;
+  font-size: 1.05em;
+}
+
+.description p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+@media (max-width: 900px) {
+  .main-container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .profile-section .info {
+    grid-template-columns: 1fr;
+  }
+}
+
+footer {
+  background-color: #2d3748;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.p-6 img {
+  transition: transform 0.3s ease-in-out;
+}
+
+.p-6 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
